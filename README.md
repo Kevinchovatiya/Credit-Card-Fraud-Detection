@@ -18,7 +18,11 @@ streamlit run app.py
 ```
 
 ## Results
-Test metrics are saved in `results.md`.
+Best model: **XGBoost**, tested on the latest 20% of transactions (alert threshold 0.13).
+
+| Precision | Recall | F1 | ROC-AUC | PR-AUC |
+|---|---|---|---|---|
+| 0.770 | 0.760 | 0.765 | 0.978 | 0.786 |
 
 ![Model comparison](images/model_comparison.png)
 ![Precision-recall](images/precision_recall.png)
